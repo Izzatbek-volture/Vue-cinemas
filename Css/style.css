@@ -1,0 +1,197 @@
+  body {
+      background-color: #0f172a;
+      color: white;
+    }
+    .hero {
+      background: url("../img/header-bg.png") no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+    .fz{
+      font-size: 64px;
+    }
+    .kong-img{
+      background-image: url(../img/header-bg.png);
+      background-size: cover;
+      margin-top: 30px;
+    }
+    .lf{
+      height: 640px;
+      background: #070F19BF;
+    }
+    .the-end{
+      margin-top: 0px;
+    }
+    .hero h1 {
+      font-size: 100px;
+      font-weight: bold;
+    }
+    .hero p {
+      max-width: 600px;
+      margin: 1rem auto;
+    }
+    .movie-card img {
+      border-radius: 10px;
+      object-fit: cover;
+      height: 250px;
+    }
+    .movie-card .card {
+      background-color: #1e293b;
+      color: white;
+    }
+    .rang{
+      background-color: orange;
+    }
+
+
+    .blackwidow-section {
+      background: url("../img/main-bg.png") no-repeat center center/cover;
+      color: #000;
+      padding: 100px 30px;
+    }
+    .blackwidow-box {
+      background-color: rgba(255, 255, 255, 0.9);
+      max-width: 600px;
+      padding: 30px;
+      border-radius: 10px;
+    }
+    .collections h2 {
+      color: orange;
+      margin-bottom: 30px;
+    }
+    .collection-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+    }
+    .collection-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .collection-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      color: white;
+      transition: 0.3s;
+    }
+    .collection-card:hover .collection-overlay {
+      background: rgba(0, 0, 0, 0.7);
+    }
+    .collection-overlay i {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+       .series-section h2 {
+      color: orange;
+      margin-bottom: 30px;
+    }
+    .got-banner {
+      background: url("../img/footer-bg.png") no-repeat center center/cover;
+      border-radius: 10px;
+      padding: 60px 30px;
+      position: relative;
+    }
+    .got-banner .content {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 30px;
+      border-radius: 10px;
+    }
+    .got-banner h3 {
+      font-size: 2rem;
+      font-weight: bold;
+    }
+    .series-grid .card {
+      position: relative;
+      overflow: hidden;
+      border: none;
+      border-radius: 10px;
+    }
+    .series-grid img {
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .series-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      color: white;
+      font-weight: 500;
+      font-size: 1rem;
+      text-align: center;
+      transition: 0.3s;
+    }
+    .series-overlay i {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+    .series-grid .card:hover .series-overlay {
+      background: rgba(0, 0, 0, 0.7);
+    }
+    .app-footer {
+      background: linear-gradient(to right, orange, #ff6600);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .app-footer img {
+      height: 40px;
+      margin: 0 10px;
+    }
+  .qobiq{
+    background-image: url(../img/main-bg.png);
+    background-size: cover;
+  }
+  .bmw{
+    height: 500px;
+    background: linear-gradient(90deg, #DEF7FF 0%, #F4FCFF 45.64%, rgba(255, 255, 255, 0) 100.72%);
+  }
+  .qora{
+    color: black;
+  }
+  .marvel{
+    background-image: url(../img/marvel.png);
+    background-size: cover;
+    border-radius: 6px;
+  }
+  .qqq{
+    height:250px;
+    background: linear-gradient(270deg, rgba(7, 15, 25, 0.56) 0%, rgba(49, 114, 9, 0.56) 100%);
+    padding: 70px;
+  }
+  .calektions{
+    margin-bottom: 70px;
+  }
+  .gg{
+    color: #ff6600;
+  margin-top: 63px;
+  margin-bottom: 40px;
+  }
+.opa{
+  background-image: url(../img/footer-bg.png);
+  background-size: cover;
+  margin-bottom: 30px;
+}
+.dream{
+  height: 600px;
+  background: linear-gradient(95.68deg, rgba(35, 35, 35, 0.8) 10.86%, rgba(11, 11, 11, 0.6) 110.86%);
+}
+.wmw{
+  margin-top: 200px;
+}
